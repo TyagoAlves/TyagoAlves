@@ -45,58 +45,59 @@ Projetos públicos que representam diferentes áreas da minha atuação como des
 
 **[WinTools](https://tyagoalves.github.io/wintools/)** · ([repositório](https://github.com/TyagoAlves/wintools))
 
-Instalador gráfico open source que traz para o Linux os atalhos de produtividade do Windows: ditado por voz offline (`Win+H`), print/recorte (`Win+Shift+S`), extração de texto OCR em múltiplos monitores (`Win+Shift+T`) e histórico da área de transferência (`Win+V`), com pacotes `.deb`, `.rpm`, `pacman` e `.apk`.
+Instalador gráfico open source que traz para o Linux os atalhos de produtividade do Windows: ditado por voz offline (`Win+H`), print/recorte (`Win+Shift+S`), extração de texto OCR (`Win+Shift+T`, com suporte multi-monitor no X11 no `master`) e histórico da área de transferência (`Win+V`), com pacotes `.deb`, `.rpm`, `pacman` e `.apk`.
 
-**[configurando-antigravity-no-sistema](https://github.com/TyagoAlves/configurando-antigravity-no-sistema)**
+**[Antigravity no Linux](https://tyagoalves.github.io/projetos/antigravity-no-linux/)** · ([repositório](https://github.com/TyagoAlves/configurando-antigravity-no-sistema))
 
 Guia e script automatizado para instalar e integrar o Google Antigravity (v2.0+) no Linux (menu de aplicativos, ícone oficial extraído do `app.asar` e comando no terminal).
 
-**[configurando-monitores-no-sistema](https://github.com/TyagoAlves/configurando-monitores-no-sistema)**
+**[Monitores sem EDID](https://tyagoalves.github.io/projetos/monitores-no-linux/)** · ([repositório](https://github.com/TyagoAlves/configurando-monitores-no-sistema))
 
 Guia e script para configurar múltiplos monitores sem EDID (`1368×768`) no Linux em Xorg e Wayland.
 
 ### 🖥️ Desenvolvimento de Software
 
-**[Pomodoro-Tomato](https://github.com/TyagoAlves/Pomodoro-Tomato)**
+**[Pomodoro Tomato](https://tyagoalves.github.io/projetos/pomodoro-tomato/)** · ([repositório](https://github.com/TyagoAlves/Pomodoro-Tomato))
 
-Aplicação de produtividade com foco em desktop, construída com uma arquitetura que combina Rust, Tauri e TypeScript.
+Aplicação de produtividade com foco em desktop, combinando backend nativo em Rust/Tauri, interface em TypeScript e histórico local em SQLite.
 
-**[CineCPP-Core](https://github.com/TyagoAlves/CineCPP-Core)**
+**[CineCPP-Core](https://tyagoalves.github.io/projetos/cinecpp-core/)** · ([repositório](https://github.com/TyagoAlves/CineCPP-Core))
 
-Projeto de editor de vídeo desenvolvido em C++20, explorando desenvolvimento nativo e processamento de mídia.
+Núcleo de editor de vídeo desenvolvido em C++20 para Alpine Linux, com timeline, leitura via FFmpeg e atalhos no estilo Premiere, DaVinci e Affinity.
 
 ### 🔐 Segurança e Privacidade
 
-**[Anonimizador-Local-Presidio-JS](https://github.com/TyagoAlves/Anonimizador-Local-Presidio-JS)**
+**[Anonimizador Local](https://tyagoalves.github.io/projetos/anonimizador-local-presidio-js/)** · ([app ao vivo](https://tyagoalves.github.io/Anonimizador-Local-Presidio-JS/)) · ([repositório](https://github.com/TyagoAlves/Anonimizador-Local-Presidio-JS))
 
-Ferramenta client-side para detecção e anonimização local de dados sensíveis, com foco em privacidade e proteção de informações.
+Ferramenta client-side em JavaScript puro para detecção, validação e anonimização local de dados sensíveis no navegador, 100% offline.
 
-**[brsense](https://github.com/TyagoAlves/brsense)**
+**[BRSense](https://tyagoalves.github.io/projetos/brsense/)** · ([repositório](https://github.com/TyagoAlves/brsense))
 
-Projeto de firewall NGFW baseado em FreeBSD e PF, com recursos de filtragem de rede, DNS e API REST.
+Laboratório de firewall combinando FreeBSD 14 (PF) e automação no Windows Defender Firewall, com exportação de logs para AWS S3 e painel web de telemetria.
 
 ### 🤖 Inteligência Artificial
 
-**[opencode-lite](https://github.com/TyagoAlves/opencode-lite)**
+**[OpenCode Lite](https://tyagoalves.github.io/projetos/opencode-lite/)** · ([repositório](https://github.com/TyagoAlves/opencode-lite))
 
-Assistente de inteligência artificial local com integração Ollama e execução de ferramentas (*tool calling*).
+Assistente de código no terminal em Python com suporte a IA local via Ollama, APIs na nuvem e execução de ferramentas (*tool calling*).
 
 ### 🏥 Sistemas e Aplicações
 
-**[Prontuario-para-Psiclogos](https://github.com/TyagoAlves/Prontuario-para-Psiclogos)** · ([demo](https://psipront.vercel.app))
+**[Prontuário Psicológico](https://tyagoalves.github.io/projetos/prontuario-para-psicologos/)** · ([demo](https://psipront.vercel.app)) · ([repositório](https://github.com/TyagoAlves/Prontuario-para-Psiclogos))
 
-Sistema para gestão de prontuários psicológicos, com recursos relacionados a consentimento, histórico de registros e geração de documentos PDF.
+Sistema web para gestão de prontuários psicológicos, com consentimentos LGPD, histórico de registros, painel personalizável e geração de documentos PDF.
 
-**[OpenDesign-Rust](https://tyagoalves.github.io/OpenDesign-Rust/)** · ([repositório](https://github.com/TyagoAlves/OpenDesign-Rust))
+**[OpenDesign](https://tyagoalves.github.io/projetos/opendesign-rust/)** · ([site](https://tyagoalves.github.io/OpenDesign-Rust/)) · ([repositório](https://github.com/TyagoAlves/OpenDesign-Rust))
 
-Editor gráfico open source voltado para artes de redes sociais, construído com Fabric.js, Preact, Hono e SQLite.
+Editor gráfico offline e open source (alternativa ao Canva) empacotado em um único `.exe` para Windows com Rust, Tauri, Fabric.js e SQLite local.
 
 ---
 
 ## 🧰 Outros projetos
 
-Além dos projetos em destaque, também desenvolvo soluções voltadas à infraestrutura, automação e integração com hardware:
+Além dos projetos em destaque, também mantenho soluções voltadas à infraestrutura, automação e identidade compartilhada do portal:
 
+- **[style](https://github.com/TyagoAlves/style):** cabeçalho, menu, tema Claro/Escuro e rodapé únicos compartilhados entre todas as páginas de `tyagoalves.github.io`.
 - **[Gerenciador-AD](https://github.com/TyagoAlves/Gerenciador-AD):** gerenciamento de Active Directory com PowerShell e Windows Forms.
 - **[Fila-Tecnicos-Service-Desk](https://github.com/TyagoAlves/Fila-Tecnicos-Service-Desk):** solução voltada à organização de filas e rotinas de atendimento técnico.
 - **[CaixaD-aguaSmart](https://github.com/TyagoAlves/CaixaD-aguaSmart):** projeto de automação e monitoramento com C++ e ESP8266.
@@ -106,7 +107,7 @@ Além dos projetos em destaque, também desenvolvo soluções voltadas à infrae
 ## 🛠️ Tecnologias e ferramentas
 
 **Linguagens**
-  
+
 `Rust` · `TypeScript` · `JavaScript` · `Python` · `C++` · `Java` · `PHP` · `PowerShell`
 
 **Frameworks e desenvolvimento**
