@@ -1,27 +1,59 @@
 # Olá, eu sou o Tyago Alves! 👋
 
-### Desenvolvedor de Software | Full-Stack | Rust | TypeScript | Python
+### Desenvolvedor de Software | Full-Stack | Linux | Rust | TypeScript | Python
+
+<p>
+  <a href="https://tyagoalves.github.io/">
+    <img src="https://img.shields.io/badge/🌐_Acesse_meu_Blog_%26_Portal-tyagoalves.github.io-2568ef?style=for-the-badge" alt="Acesse meu Blog e Portal">
+  </a>
+  <a href="https://tyagoalves.github.io/wintools/">
+    <img src="https://img.shields.io/badge/🪟_WinTools_para_Linux-Página_Oficial-16a34a?style=for-the-badge" alt="WinTools para Linux">
+  </a>
+  <a href="https://www.linkedin.com/in/tyago-alves-de-souza-26ba83180">
+    <img src="https://img.shields.io/badge/LinkedIn-Tyago_Alves-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
+
+> [!TIP]
+> **Novo Portal & Blog no ar:** acompanhe meus projetos open source, guias práticos de Linux e novidades em **[tyagoalves.github.io](https://tyagoalves.github.io/)** *(visual inspirado no Diolinux — em breve também no YouTube!)*
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e atuo como **Analista de Processos (Ticket Manager)** em Brasília, DF.
 
-Minha experiência com suporte técnico, infraestrutura e gestão de incidentes me aproximou do desenvolvimento de software. Gosto de identificar problemas reais e transformá-los em soluções: aplicações, ferramentas de automação, sistemas de segurança e projetos que conectam diferentes tecnologias.
+Minha experiência com suporte técnico, infraestrutura e gestão de incidentes me aproximou do desenvolvimento de software. Gosto de identificar problemas reais e transformá-los em soluções: aplicações, ferramentas para Linux, automações, sistemas de segurança e projetos que conectam diferentes tecnologias.
 
-Atualmente, concentro meus estudos e projetos em desenvolvimento de software, arquitetura de aplicações, segurança da informação e automação.
+Atualmente, concentro meus estudos e projetos em desenvolvimento de software, arquitetura de aplicações, segurança da informação, Linux e automação.
 
 ---
 
 ## 🚀 O que estou fazendo agora?
 
+- 🌐 Mantendo meu portal e blog pessoal em **[tyagoalves.github.io](https://tyagoalves.github.io/)** para compartilhar projetos e guias com a comunidade.
+- 🐧 Criando ferramentas e scripts práticos para o dia a dia no **Linux** (como o **[WinTools](https://tyagoalves.github.io/wintools/)**).
 - 🦀 Desenvolvendo aplicações desktop com **Rust, Tauri e TypeScript**.
 - 🤖 Explorando inteligência artificial local, integração com LLMs e *tool calling*.
 - 🔐 Construindo ferramentas voltadas à privacidade e proteção de dados.
-- 🌐 Desenvolvendo aplicações web e sistemas full-stack.
 - 🖥️ Explorando infraestrutura, redes, segurança e automação.
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas.
 
+---
+
 ## 🏆 Projetos em destaque
 
-Projetos públicos que representam diferentes áreas da minha atuação como desenvolvedor.
+Projetos públicos que representam diferentes áreas da minha atuação como desenvolvedor — veja todos organizados por categoria no meu **[portal](https://tyagoalves.github.io/#projetos)**.
+
+### 🐧 Linux & Comunidade
+
+**[WinTools](https://tyagoalves.github.io/wintools/)** · ([repositório](https://github.com/TyagoAlves/wintools))
+
+Instalador gráfico open source que traz para o Linux os atalhos de produtividade do Windows: ditado por voz offline (`Win+H`), print/recorte (`Win+Shift+S`), extração de texto OCR em múltiplos monitores (`Win+Shift+T`) e histórico da área de transferência (`Win+V`), com pacotes `.deb`, `.rpm`, `pacman` e `.apk`.
+
+**[configurando-antigravity-no-sistema](https://github.com/TyagoAlves/configurando-antigravity-no-sistema)**
+
+Guia e script automatizado para instalar e integrar o Google Antigravity (v2.0+) no Linux (menu de aplicativos, ícone oficial extraído do `app.asar` e comando no terminal).
+
+**[configurando-monitores-no-sistema](https://github.com/TyagoAlves/configurando-monitores-no-sistema)**
+
+Guia e script para configurar múltiplos monitores sem EDID (`1368×768`) no Linux em Xorg e Wayland.
 
 ### 🖥️ Desenvolvimento de Software
 
@@ -51,9 +83,13 @@ Assistente de inteligência artificial local com integração Ollama e execuçã
 
 ### 🏥 Sistemas e Aplicações
 
-**[Prontuario-para-Psiclogos](https://github.com/TyagoAlves/Prontuario-para-Psiclogos)**
+**[Prontuario-para-Psiclogos](https://github.com/TyagoAlves/Prontuario-para-Psiclogos)** · ([demo](https://psipront.vercel.app))
 
 Sistema para gestão de prontuários psicológicos, com recursos relacionados a consentimento, histórico de registros e geração de documentos PDF.
+
+**[OpenDesign-Rust](https://tyagoalves.github.io/OpenDesign-Rust/)** · ([repositório](https://github.com/TyagoAlves/OpenDesign-Rust))
+
+Editor gráfico open source voltado para artes de redes sociais, construído com Fabric.js, Preact, Hono e SQLite.
 
 ---
 
@@ -98,11 +134,12 @@ Além dos projetos em destaque, também desenvolvo soluções voltadas à infrae
 
 ---
 
-## 📫 Contato
+## 📫 Contato & Links
 
+- 🌐 **Blog & Portal:** [tyagoalves.github.io](https://tyagoalves.github.io/)
 - 💼 **LinkedIn:** [Tyago Alves](https://www.linkedin.com/in/tyago-alves-de-souza-26ba83180)
 - 📧 **E-mail:** [tyagoalvesds@outlook.com.br](mailto:tyagoalvesds@outlook.com.br)
 
 ---
 
-⭐ Obrigado por visitar meu perfil! Fique à vontade para explorar meus projetos e acompanhar minha evolução como desenvolvedor.
+⭐ Obrigado por visitar meu perfil! Passe também no meu blog em **[tyagoalves.github.io](https://tyagoalves.github.io/)** para acompanhar meus projetos e guias.
