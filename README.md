@@ -45,7 +45,7 @@ Projetos públicos que representam diferentes áreas da minha atuação como des
 
 **[WinTools](https://tyagoalves.github.io/wintools/)** · ([repositório](https://github.com/TyagoAlves/wintools))
 
-Instalador gráfico open source que traz para o Linux os atalhos de produtividade do Windows: ditado por voz offline (`Win+H`), print/recorte (`Win+Shift+S`), extração de texto OCR (`Win+Shift+T`, com suporte multi-monitor no X11 no `master`) e histórico da área de transferência (`Win+V`), com pacotes `.deb`, `.rpm`, `pacman` e `.apk`.
+Instalador gráfico open source (**v2.0.0**, 100% nativo em GTK3 + Cairo) que traz para o Linux as ferramentas e janelas flutuantes do Windows 11: ditado por voz offline com `faster-whisper` (`Win+H`), barra de captura com 5 modos (`Win+Shift+S`), extração de texto OCR interativa (`Win+Shift+T`) e histórico nativo com abas de Emojis/Kaomojis/Símbolos e tema claro/escuro automático (`Win+V`, sem CopyQ), com pacotes `.deb`, `.rpm`, `pacman` e `.apk`.
 
 **[Antigravity no Linux](https://tyagoalves.github.io/projetos/antigravity-no-linux/)** · ([repositório](https://github.com/TyagoAlves/configurando-antigravity-no-sistema))
 
